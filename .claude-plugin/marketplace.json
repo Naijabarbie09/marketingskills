@@ -57,6 +57,14 @@
         "./skills/social-content",
         "./skills/video"
       ]
+    },
+    {
+      "name": "stop-slop",
+      "description": "Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.",
+      "source": "./",
+      "skills": [
+        "./skills/stop-slop"
+      ]
     }
   ]
 }
